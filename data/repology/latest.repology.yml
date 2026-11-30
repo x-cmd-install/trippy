@@ -1,81 +1,10 @@
-- repo: homebrew
+- repo: crates_io
   srcname: trippy
   visiblename: trippy
-  version: 0.13.0
-  origversion: null
-  status: newest
-  summary: Network diagnostic tool, inspired by mtr
-- repo: homebrew
-  srcname: trippy
-  visiblename: trippy
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Network diagnostic tool, inspired by mtr
-- repo: gentoo
-  srcname: net-analyzer/trippy
-  visiblename: net-analyzer/trippy
   version: 0.13.0
   origversion: null
   status: newest
   summary: A network diagnostic tool
-  maintainers:
-    - flow@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - ISC
-    - MIT
-    - Unicode-3.0
-    - WTFPL-2
-    - ZLIB
-  categories:
-    - net-analyzer
-- repo: kali_rolling
-  subrepo: main
-  srcname: trippy
-  binnames:
-    - trippy
-  visiblename: trippy
-  version: 0.13.0
-  origversion: 0.13.0+dfsg-3
-  status: newest
-  maintainers:
-    - ncts@debian.org
-  categories:
-    - misc
-- repo: gentoo
-  srcname: net-analyzer/trippy
-  visiblename: net-analyzer/trippy
-  version: 0.12.2
-  origversion: null
-  status: legacy
-  summary: A network diagnostic tool
-  maintainers:
-    - flow@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - ISC
-    - MIT
-    - Unicode-3.0
-    - WTFPL-2
-    - ZLIB
-  categories:
-    - net-analyzer
-- repo: alpine_edge
-  subrepo: testing
-  srcname: trippy
-  binname: trippy
-  visiblename: trippy
-  version: 0.13.0
-  origversion: 0.13.0-r0
-  status: newest
-  summary: combines the functionality of traceroute and ping and is designed to assist with the analysis of networking issues.
-  maintainers:
-    - simon-alpine@fraho.eu
-  licenses:
-    - Apache-2.0
 - repo: alpine_edge
   subrepo: testing
   srcname: trippy
@@ -85,6 +14,19 @@
   origversion: 0.13.0-r0
   status: newest
   summary: Bash completions for trippy
+  maintainers:
+    - simon-alpine@fraho.eu
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: testing
+  srcname: trippy
+  binname: trippy
+  visiblename: trippy
+  version: 0.13.0
+  origversion: 0.13.0-r0
+  status: newest
+  summary: combines the functionality of traceroute and ping and is designed to assist with the analysis of networking issues.
   maintainers:
     - simon-alpine@fraho.eu
   licenses:
@@ -180,13 +122,6 @@
   origversion: null
   status: newest
   summary: Trippy combines the functionality of traceroute and ping and is designed to assist with the analysis of networking issues
-- repo: crates_io
-  srcname: trippy
-  visiblename: trippy
-  version: 0.13.0
-  origversion: null
-  status: newest
-  summary: A network diagnostic tool
 - repo: debian_13
   subrepo: trixie/main
   srcname: trippy
@@ -251,6 +186,71 @@
     - ehaupt@freebsd.org
   categories:
     - net
+- repo: gentoo
+  srcname: net-analyzer/trippy
+  visiblename: net-analyzer/trippy
+  version: 0.12.2
+  origversion: null
+  status: legacy
+  summary: A network diagnostic tool
+  maintainers:
+    - flow@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - ISC
+    - MIT
+    - Unicode-3.0
+    - WTFPL-2
+    - ZLIB
+  categories:
+    - net-analyzer
+- repo: gentoo
+  srcname: net-analyzer/trippy
+  visiblename: net-analyzer/trippy
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: A network diagnostic tool
+  maintainers:
+    - flow@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - ISC
+    - MIT
+    - Unicode-3.0
+    - WTFPL-2
+    - ZLIB
+  categories:
+    - net-analyzer
+- repo: homebrew
+  srcname: trippy
+  visiblename: trippy
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Network diagnostic tool, inspired by mtr
+- repo: homebrew
+  srcname: trippy
+  visiblename: trippy
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Network diagnostic tool, inspired by mtr
+- repo: kali_rolling
+  subrepo: main
+  srcname: trippy
+  binnames:
+    - trippy
+  visiblename: trippy
+  version: 0.13.0
+  origversion: 0.13.0+dfsg-3
+  status: newest
+  maintainers:
+    - ncts@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: net-analyzer/trippy
   visiblename: net-analyzer/trippy
