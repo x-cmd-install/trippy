@@ -1,34 +1,17 @@
-- repo: liguros_develop
-  srcname: net-analyzer/trippy
-  visiblename: net-analyzer/trippy
-  version: 0.12.2
-  origversion: null
-  status: legacy
-  summary: A network diagnostic tool
-  maintainers:
-    - flow@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - ISC
-    - MIT
-    - Unicode-3.0
-    - WTFPL-2
-    - ZLIB
-  categories:
-    - net-analyzer
-- repo: manjaro_stable
-  subrepo: extra
+- repo: raspbian_stable
+  subrepo: main
   srcname: trippy
-  binname: trippy
+  binnames:
+    - trippy
   visiblename: trippy
-  version: 0.13.0
-  origversion: 0.13.0-2
-  status: newest
-  summary: A network diagnostic tool
-  licenses:
-    - Apache-2.0
-- repo: kali_rolling
+  version: 0.12.2
+  origversion: 0.12.2+dfsg-1
+  status: outdated
+  maintainers:
+    - ncts@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
   subrepo: main
   srcname: trippy
   binnames:
@@ -41,15 +24,28 @@
     - ncts@debian.org
   categories:
     - misc
-- repo: manjaro_testing
-  subrepo: extra
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
   srcname: trippy
-  binname: trippy
+  binnames:
+    - trippy
   visiblename: trippy
-  version: 0.13.0
-  origversion: 0.13.0-2
-  status: newest
+  version: 0.12.2
+  origversion: 0.12.2+dfsg-1
+  status: outdated
+  maintainers:
+    - ncts@debian.org
+  categories:
+    - universe/misc
+- repo: nix_stable_24_05
+  srcname: trippy
+  visiblename: trippy
+  version: 0.10.0
+  origversion: null
+  status: outdated
   summary: A network diagnostic tool
+  maintainers:
+    - figsoda@pm.me
   licenses:
     - Apache-2.0
 - repo: alpine_edge
@@ -240,6 +236,39 @@
     - ehaupt@freebsd.org
   categories:
     - net
+- repo: nix_stable_24_11
+  srcname: trippy
+  visiblename: trippy
+  version: 0.11.0
+  origversion: null
+  status: outdated
+  summary: Network diagnostic tool
+  maintainers:
+    - figsoda@pm.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: trippy
+  visiblename: trippy
+  version: 0.12.2
+  origversion: null
+  status: outdated
+  summary: Network diagnostic tool
+  maintainers:
+    - figsoda@pm.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: trippy
+  visiblename: trippy
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Network diagnostic tool
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
 - repo: gentoo
   srcname: net-analyzer/trippy
   visiblename: net-analyzer/trippy
@@ -292,6 +321,19 @@
   origversion: null
   status: rolling
   summary: Network diagnostic tool, inspired by mtr
+- repo: kali_rolling
+  subrepo: main
+  srcname: trippy
+  binnames:
+    - trippy
+  visiblename: trippy
+  version: 0.13.0
+  origversion: 0.13.0+dfsg-3
+  status: newest
+  maintainers:
+    - ncts@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: net-analyzer/trippy
   visiblename: net-analyzer/trippy
@@ -349,6 +391,47 @@
     - ZLIB
   categories:
     - net-analyzer
+- repo: liguros_develop
+  srcname: net-analyzer/trippy
+  visiblename: net-analyzer/trippy
+  version: 0.12.2
+  origversion: null
+  status: legacy
+  summary: A network diagnostic tool
+  maintainers:
+    - flow@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - ISC
+    - MIT
+    - Unicode-3.0
+    - WTFPL-2
+    - ZLIB
+  categories:
+    - net-analyzer
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: trippy
+  binname: trippy
+  visiblename: trippy
+  version: 0.13.0
+  origversion: 0.13.0-2
+  status: newest
+  summary: A network diagnostic tool
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: trippy
+  binname: trippy
+  visiblename: trippy
+  version: 0.13.0
+  origversion: 0.13.0-2
+  status: newest
+  summary: A network diagnostic tool
+  licenses:
+    - Apache-2.0
 - repo: manjaro_unstable
   subrepo: extra
   srcname: trippy
@@ -380,6 +463,15 @@
   summary: A network diagnostic tool (mingw-w64)
   licenses:
     - spdx:Apache-2.0
+- repo: scoop
+  subrepo: main
+  binname: trippy
+  visiblename: trippy
+  version: 0.13.0
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
 - repo: msys2_ucrt64
   srcname: mingw-w64-trippy
   binname: mingw-w64-ucrt-x86_64-trippy
@@ -390,50 +482,6 @@
   summary: A network diagnostic tool (mingw-w64)
   licenses:
     - spdx:Apache-2.0
-- repo: nix_stable_24_05
-  srcname: trippy
-  visiblename: trippy
-  version: 0.10.0
-  origversion: null
-  status: outdated
-  summary: A network diagnostic tool
-  maintainers:
-    - figsoda@pm.me
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: trippy
-  visiblename: trippy
-  version: 0.11.0
-  origversion: null
-  status: outdated
-  summary: Network diagnostic tool
-  maintainers:
-    - figsoda@pm.me
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: trippy
-  visiblename: trippy
-  version: 0.12.2
-  origversion: null
-  status: outdated
-  summary: Network diagnostic tool
-  maintainers:
-    - figsoda@pm.me
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: trippy
-  visiblename: trippy
-  version: 0.13.0
-  origversion: null
-  status: newest
-  summary: Network diagnostic tool
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: trippy
   visiblename: trippy
@@ -496,7 +544,7 @@
   categories:
     - Productivity/Networking/Diagnostic
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: trippy
   binnames:
     - trippy
@@ -509,7 +557,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: trippy
   binnames:
     - trippy
@@ -570,54 +618,6 @@
     - ncts@debian.org
   categories:
     - net
-- repo: raspbian_stable
-  subrepo: main
-  srcname: trippy
-  binnames:
-    - trippy
-  visiblename: trippy
-  version: 0.12.2
-  origversion: 0.12.2+dfsg-1
-  status: outdated
-  maintainers:
-    - ncts@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: trippy
-  binnames:
-    - trippy
-  visiblename: trippy
-  version: 0.13.0
-  origversion: 0.13.0+dfsg-3
-  status: newest
-  maintainers:
-    - ncts@debian.org
-  categories:
-    - misc
-- repo: scoop
-  subrepo: main
-  binname: trippy
-  visiblename: trippy
-  version: 0.13.0
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: trippy
-  binnames:
-    - trippy
-  visiblename: trippy
-  version: 0.12.2
-  origversion: 0.12.2+dfsg-1
-  status: outdated
-  maintainers:
-    - ncts@debian.org
-  categories:
-    - universe/misc
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: trippy
