@@ -38,22 +38,22 @@ Total: **37,690** lines of code across **165** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,260 · **Forks**: 311 · **Open issues**: 365 · **Contributors**: 28
+- **Stars**: 8,267 · **Forks**: 311 · **Open issues**: 365 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 1250 · **Open PRs**: 18 · **Closed issues**: 301 · **Open issues**: 64 · **Commits**: 2200
+- **Releases**: 16 · **Merged PRs**: 1250 · **Open PRs**: 19 · **Closed issues**: 301 · **Open issues**: 64 · **Commits**: 2200
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 17 | 6 | 1 | 3 | 23 |
-| last60d | 2026-10-13 | 0 | 24 | 7 | 3 | 4 | 33 |
-| 90d | 2026-09-13 | 0 | 33 | 7 | 4 | 4 | 44 |
-| last180d | 2026-06-15 | 0 | 55 | 11 | 5 | 6 | 70 |
-| 360d | 2025-12-17 | 0 | 134 | 14 | 17 | 10 | 163 |
-| last720d | 2024-12-22 | 2 | 309 | 16 | 56 | 31 | 400 |
+| 30d | 2026-11-13 | 0 | 17 | 7 | 1 | 3 | 7 |
+| last60d | 2026-10-14 | 0 | 24 | 8 | 2 | 4 | 32 |
+| 90d | 2026-09-14 | 0 | 31 | 8 | 4 | 4 | 43 |
+| last180d | 2026-06-16 | 0 | 55 | 12 | 5 | 6 | 69 |
+| 360d | 2025-12-18 | 0 | 134 | 15 | 17 | 10 | 155 |
+| last720d | 2024-12-23 | 2 | 302 | 17 | 56 | 31 | 400 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for trippy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:39:09Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:07:45Z._
