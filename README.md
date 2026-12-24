@@ -38,22 +38,22 @@ Total: **37,690** lines of code across **165** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,287 · **Forks**: 317 · **Open issues**: 365 · **Contributors**: 28
+- **Stars**: 8,290 · **Forks**: 319 · **Open issues**: 365 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 1253 · **Open PRs**: 28 · **Closed issues**: 301 · **Open issues**: 64 · **Commits**: 2203
+- **Releases**: 16 · **Merged PRs**: 1253 · **Open PRs**: 30 · **Closed issues**: 301 · **Open issues**: 64 · **Commits**: 2203
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 8 | 13 | 0 | 1 | 8 |
-| last60d | 2026-10-24 | 0 | 25 | 17 | 1 | 3 | 29 |
-| 90d | 2026-09-24 | 0 | 34 | 17 | 4 | 4 | 44 |
-| last180d | 2026-06-26 | 0 | 56 | 20 | 5 | 6 | 72 |
-| 360d | 2025-12-28 | 0 | 129 | 24 | 16 | 10 | 157 |
-| last720d | 2025-01-02 | 2 | 295 | 26 | 52 | 30 | 380 |
+| 30d | 2026-11-24 | 0 | 8 | 15 | 0 | 1 | 8 |
+| last60d | 2026-10-25 | 0 | 24 | 19 | 1 | 3 | 29 |
+| 90d | 2026-09-25 | 0 | 34 | 19 | 3 | 4 | 44 |
+| last180d | 2026-06-27 | 0 | 56 | 22 | 5 | 6 | 72 |
+| 360d | 2025-12-29 | 0 | 129 | 26 | 16 | 10 | 157 |
+| last720d | 2025-01-03 | 2 | 294 | 28 | 52 | 30 | 377 |
 
 ## Release assets
 
@@ -77,6 +77,23 @@ Total: **37,690** lines of code across **165** files in the top 5 languages.
 | [trippy_x86_64-unknown-linux-gnu_0.13.0_amd64.deb](https://github.com/fujiapple852/trippy/releases/download/0.13.0/trippy_x86_64-unknown-linux-gnu_0.13.0_amd64.deb) | 2.2 MiB | `native/linux/x64/glibc` |
 | [trippy_x86_64-unknown-linux-musl_0.13.0_amd64.deb](https://github.com/fujiapple852/trippy/releases/download/0.13.0/trippy_x86_64-unknown-linux-musl_0.13.0_amd64.deb) | 2.3 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **55** distros on [repology.org](https://repology.org/project/trippy). **41** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.13.0` | ✅ latest |
+| Debian 14 | `0.13.0` | ✅ latest |
+| Debian 13 | `0.12.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.13.0` | ✅ latest |
+| Arch | `0.13.0` | ✅ latest |
+| Homebrew | `0.13.0` | ✅ latest |
+| Nix unstable | `0.13.0` | ✅ latest |
+| Void | `0.13.0` | ✅ latest |
+| Alpine edge | `0.13.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.13.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for trippy lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `trippy` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +103,4 @@ Install metadata for trippy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:48:16Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:50:51Z._
