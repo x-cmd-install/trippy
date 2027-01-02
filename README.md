@@ -14,11 +14,11 @@ x install trippy
 
 ## Code insight
 
-Total: **37,690** lines of code across **165** files in the top 5 languages.
+Total: **37,692** lines of code across **165** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 26,853 | 224 | 2,377 | 100 |
+| Rust | 26,855 | 224 | 2,377 | 100 |
 | Json | 7,330 | 0 | 0 | 6 |
 | Toml | 2,746 | 275 | 365 | 47 |
 | Svg | 477 | 0 | 36 | 11 |
@@ -33,27 +33,27 @@ Total: **37,690** lines of code across **165** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.13.0` (2025-05-05)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2027-01-01
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 8,318 · **Forks**: 320 · **Open issues**: 365 · **Contributors**: 28
+- **Stars**: 8,325 · **Forks**: 320 · **Open issues**: 365 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 1253 · **Open PRs**: 34 · **Closed issues**: 301 · **Open issues**: 64 · **Commits**: 2203
+- **Releases**: 16 · **Merged PRs**: 1254 · **Open PRs**: 34 · **Closed issues**: 301 · **Open issues**: 64 · **Commits**: 2204
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 6 | 17 | 0 | 0 | 6 |
-| last60d | 2026-11-02 | 0 | 23 | 22 | 1 | 3 | 29 |
-| 90d | 2026-10-03 | 0 | 31 | 23 | 3 | 4 | 44 |
-| last180d | 2026-07-05 | 0 | 54 | 26 | 5 | 5 | 72 |
-| 360d | 2026-01-06 | 0 | 126 | 29 | 16 | 9 | 156 |
-| last720d | 2025-01-11 | 1 | 290 | 32 | 50 | 30 | 372 |
+| 30d | 2026-12-03 | 0 | 7 | 17 | 0 | 0 | 7 |
+| last60d | 2026-11-03 | 0 | 24 | 22 | 1 | 3 | 30 |
+| 90d | 2026-10-04 | 0 | 32 | 23 | 3 | 4 | 45 |
+| last180d | 2026-07-06 | 0 | 55 | 26 | 5 | 5 | 73 |
+| 360d | 2026-01-07 | 0 | 126 | 29 | 16 | 9 | 157 |
+| last720d | 2025-01-12 | 1 | 291 | 32 | 50 | 30 | 373 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for trippy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:30:03Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:51:27Z._
